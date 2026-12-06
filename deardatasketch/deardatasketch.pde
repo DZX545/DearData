@@ -79,11 +79,13 @@ void setup() {
 
 
   // 160 RAIN DROPLETS
+  // Creates raindrop objects
   for (int i = 0; i < 160; i++) {
     rain.add(new RainDrop());
   }
 
   // THREE BIRDS
+  // Creates bird objects with with its own starting position and size/speed
   birds.add(new Bird(-35, 85, 0.85));
   birds.add(new Bird(-105, 125, 1.0));
   birds.add(new Bird(-175, 100, 0.72));
@@ -351,8 +353,11 @@ void addBranchFlowers(
     }
 
     // CREATES THE BLOSSOM USING THE RECORDED TRAIN DATA
-    // Creates a blossom with its position, mood and random size
-    flowers.add(new Flower(fx, fy, flowerMood, random(10, 14), x, y));
+    //Creates a new flower object and adds it to the flowers ArrayList
+    flowers.add(new Flower(
+      fx, fy, flowerMood, // Creates a blossom with its position, mood and size
+      random(10, 14), x, y
+      ));
 
     flowerIndex++;    // Moves to the next day's train data for the next blossom
   }    // Closes the for loop
@@ -524,8 +529,8 @@ class Petal {
           owner.petalsLanded++;    // Increases the landed petal count of its original blossom
         }   // Closes the owner != null if statement
       }   // Closes the y >= hillSurfaceY if statement
-    }     // Closes the update() method
-  }      // Closes the Petal class
+    }    // Closes the !landed if statement
+  }     // Closes the update() method
 
   // DRAWS THE PETAL
   void display() {
@@ -743,7 +748,8 @@ class Flower {
 
       // CREATES 18 FALLING PETALS
       for (int i = 0; i < 18; i++) {
-        petals.add(new Petal(x, y, this));  // Creates a petal at the blossom's position and links it to this blossom
+        // Creates a new petal oject and stores each object in the petals ArrayList
+        petals.add(new Petal(x, y, this));  // Connects each petal to the Flower object that created it
       }
 
       startRain(20); // Starts the rain timer for 20 frames
