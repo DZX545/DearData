@@ -42,12 +42,12 @@ int flowerIndex = 0;         // KEEPS TRACK OF WHICH DAY EACH BLOSSOM REPRESENTS
 
 // Rain sound: "Soft Window-Pattering Rain 46"
 // Source: SFXMint
-// https://sfxmint.com/sounds/ambience-rain-46
+// URL: https://sfxmint.com/sounds/ambience-rain-46
 // Licence: CC0 1.0 (Public Domain)
 
 // Bird sound: "Melodic Warbling Bird Chirping 44"
 // Source: SFXMint
-// https://sfxmint.com/sounds/animal-bird-44
+// URL: https://sfxmint.com/sounds/animal-bird-44
 // Licence: CC0 1.0 (Public Domain)
 
 SoundFile rainSound;  // STORES THE RAIN AUDIO FILE
